@@ -38,8 +38,7 @@ Internal x64 C++ DLL for **Redmatch 2** (Unity IL2CPP), rendered natively throug
 - Player Mods: Hitbox Expander (adjustable scale), Bullet TP (`Hold LMB`)
 
 ### Misc
-- Safe full DLL unload (`Unload DLL` button or `END` key) restoring hooks, materials, hitboxes, and world settings before `FreeLibraryAndExitThread`
-
+- Safe full DLL unload (`Unload DLL` button or `END` key) can cause sometimes crashes 
 ## Controls
 
 | Key | Action |
